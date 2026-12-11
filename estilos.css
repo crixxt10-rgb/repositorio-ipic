@@ -1,0 +1,66 @@
+/* Estilos simples - azul oscuro */
+
+body{
+    background-color: white;
+    color: #000000;
+}
+
+header{
+    background-color: #0B1F3A;
+    color: white;
+}
+
+header h1{
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+header p{
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.navbar{
+    background-color: #4a8fd3;
+}
+
+.navbar a{
+    color: white;
+    white-space: nowrap;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active{
+    background-color: #1E5A8C;
+    color: white;
+    border-radius: 30px;
+}
+
+.divisor{
+    width: 120px;
+    margin: 2rem auto;
+}
+
+.card-header{
+    background-color: #85a1bd;
+    color: white;
+}
+
+.card-title{
+    color: #123A63;
+}
+
+.table thead th{
+    background-color: #0B1F3A;
+    color: white;
+}
+
+.badge-equipo{
+    background-color: #9CC3E6;
+    color: #0B1F3A;
+}
+
+footer{
+    background-color: #0B1F3A;
+    color: white;
+}
